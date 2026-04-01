@@ -221,3 +221,4 @@ override.tf.json
 # Local secrets
 keys/
 !*.example.json
+data-engineering-zoomcamp/
