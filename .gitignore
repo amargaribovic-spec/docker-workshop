@@ -222,3 +222,6 @@ override.tf.json
 keys/
 !*.example.json
 data-engineering-zoomcamp/
+
+# Local datasets and downloaded course data
+data/
